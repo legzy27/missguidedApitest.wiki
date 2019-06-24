@@ -46,7 +46,7 @@ Outcome
 response 400
 bad request
 
-Delete reuest
+Delete request
 logout
 https://missguided.poq.io
 
